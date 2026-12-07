@@ -1,12 +1,12 @@
 {
   "schema": "gea-update/1",
   "produkt": "GEA",
-  "version": "2.1.10",
-  "buildDatum": "2026-12-05",
-  "commit": "be49969",
-  "veroeffentlicht": "2026-12-05T23:19:46Z",
-  "url": "https://github.com/GoossensEnergyGmbH/gea-neu-updates/releases/download/v2.1.10/GEA_2.1.10_x64-setup.exe",
-  "sha256": "9c3f6e5350301ab0d99ea3958a9a73113d0d29709793111ddf3264381313ada8",
-  "groesse": 26997280,
-  "signatur": "8nFG2p3n2jnQmkfNPkbrNZIWp8aBINpGHBP0BWx8d1KbuzSPxqlCVs/RQfh0jvx1U1HSXaL3LEz2HCpq6np2CA=="
+  "version": "2.1.11",
+  "buildDatum": "2026-12-07",
+  "commit": "e375120",
+  "veroeffentlicht": "2026-12-07T20:35:25Z",
+  "url": "https://github.com/GoossensEnergyGmbH/gea-neu-updates/releases/download/v2.1.11/GEA_2.1.11_x64-setup.exe",
+  "sha256": "ebed81f1ce44b778a6e7d4bc76fbd20486a77e74ca3888ad04d4a0f3fdc74263",
+  "groesse": 31953808,
+  "signatur": "5tKYL5zYsjNiL+Sam37UsNChlXOURsmV6wwkRo8sVovw43ldaDkgJx99ZEBdyDaUgbFD1YhnAZjL0chNUh56DA=="
 }
